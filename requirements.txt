@@ -1,0 +1,8 @@
+Django>=5.2
+python-decouple>=3.8
+pillow
+djangorestframework
+markdown
+django-filter 
+drf-spectacular
+drf-spectacular[sidecar]
